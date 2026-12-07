@@ -65,7 +65,7 @@ Rather than leaving daily floor performance trapped in disconnected spreadsheets
 
 * `DASHBOARD10.png` — Executive KPI cards, activity performance breakdown, and `Actual Units by Activity Type` chart
 * `DASHBOARD11.png` — Full activity totals row and shift performance table (`Morning Shift`, `Evening Shift`, `Night Shift`)
-* `ZONES.png` — `Zones_&_Teams` reference table and summary rollups across shifts and team leads[cite: 13]
+* `ZONES.png` — `Zones_&_Teams` reference table and summary rollups across shifts and team leads
 
 ---
 
