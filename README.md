@@ -1,8 +1,8 @@
 # Warehouse & Dispatch Productivity Tracker: 5-Tab Excel Operational & Shift BI Engine
 
-**Author:** Guma Adolf | Founder & Lead Data Architect, NG Advisory Co.
-**Live Interactive App:** [ng-advisory-co.streamlit.app](https://ng-advisory-co.streamlit.app)
-**LinkedIn:** [linkedin.com/in/gumadolf](https://www.linkedin.com/in/gumadolf)
+**Author:** Guma Adolf | Founder & Lead Data Architect, NG Advisory Co.  
+**Live Interactive App:** [ng-advisory-co.streamlit.app](https://ng-advisory-co.streamlit.app)  
+**LinkedIn:** [linkedin.com/in/gumadolf](https://www.linkedin.com/in/gumadolf)  
 **Operational Alignment:** UAE Warehouse, Port-Adjacent Logistics & Multi-Shift Execution
 
 ---
